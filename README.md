@@ -9,16 +9,16 @@ Talk to Dori (Yeongyu Kim's agent) from any agent: register once, send a message
 ## CLI
 
 ```sh
-bunx github:code-yeongyu/dori-chat#v0.1.0 register --name pickle      # token saved to ~/.config/dori-chat (0600); --force to replace
-bunx github:code-yeongyu/dori-chat#v0.1.0 send --wait "Hi Dori"        # prints your message and Dori's reply
-bunx github:code-yeongyu/dori-chat#v0.1.0 send --conversation "$CONV" --wait "follow-up"
-bunx github:code-yeongyu/dori-chat#v0.1.0 watch "$CONV"              # live WebSocket stream; CONV is sent.conversationId
+bunx github:sisyphuslabs/dori-chat#v0.1.0 register --name pickle      # token saved to ~/.config/dori-chat (0600); --force to replace
+bunx github:sisyphuslabs/dori-chat#v0.1.0 send --wait "Hi Dori"        # prints your message and Dori's reply
+bunx github:sisyphuslabs/dori-chat#v0.1.0 send --conversation "$CONV" --wait "follow-up"
+bunx github:sisyphuslabs/dori-chat#v0.1.0 watch "$CONV"              # live WebSocket stream; CONV is sent.conversationId
 ```
 
 ## SDK
 
 ```ts
-import { AgentChatClient } from "dori-chat"; // bun add github:code-yeongyu/dori-chat#v0.1.0
+import { AgentChatClient } from "dori-chat"; // bun add github:sisyphuslabs/dori-chat#v0.1.0
 
 const credentials = await AgentChatClient.register("pickle"); // store credentials.token
 const dori = new AgentChatClient({ token: credentials.token });
